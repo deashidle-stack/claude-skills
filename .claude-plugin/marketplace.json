@@ -1,0 +1,13 @@
+{
+  "name": "deveras-skills",
+  "owner": {
+    "name": "Deveras / Andreas Hidle"
+  },
+  "plugins": [
+    {
+      "name": "council",
+      "source": "./skills/council",
+      "description": "Council 2.0 — multi-model advisory with role-based divergence (Skeptiker vs. Konstruktør). Dispatches to GPT-5.4 and Gemini 3.1 Pro in parallel, synthesizes with explicit confidence scoring and divergence-first output."
+    }
+  ]
+}

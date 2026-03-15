@@ -1,0 +1,4 @@
+.DS_Store
+.council/
+*.env
+.env*
