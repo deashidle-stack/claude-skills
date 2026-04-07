@@ -8,6 +8,26 @@
       "name": "council",
       "source": "./skills/council",
       "description": "Council 2.0 — multi-model advisory with role-based divergence (Skeptiker vs. Konstruktør). Dispatches to GPT-5.4 and Gemini 3.1 Pro in parallel, synthesizes with explicit confidence scoring and divergence-first output."
+    },
+    {
+      "name": "human-delegation-provenance",
+      "source": "./skills/human-delegation-provenance",
+      "description": "Design Ed25519 + RFC 8785 cryptographic provenance chains that prove every irreversible agent action was authorized by a specific human through a verifiable, offline-checkable chain of delegations. Codifies the HDP protocol (Dalugoda, arXiv:2604.04522, 2026)."
+    },
+    {
+      "name": "audited-agent-handoff",
+      "source": "./skills/audited-agent-handoff",
+      "description": "Design multi-agent workflows with deterministic validators and fail-stop audited handoffs at every irreversible frontier edge, so bad LLM outputs cannot reach production without an independent gate catching them. Codifies EnviSmart's three-track architecture (Guan, Liu, Wu, Bahreini, arXiv:2604.01647, PEARC 2026)."
+    },
+    {
+      "name": "hierarchical-skill-extraction",
+      "source": "./skills/hierarchical-skill-extraction",
+      "description": "Turn raw agent trajectories into a reusable, three-tier skill library (planning → functional → atomic) so agents get progressively more capable across runs without retraining. Codifies the SkillX framework (Li et al., arXiv:2604.04804, 2026)."
+    },
+    {
+      "name": "automation-intensity-decision",
+      "source": "./skills/automation-intensity-decision",
+      "description": "Decide whether to automate a task fully, partially, or not at all — using a cost-minimization framework grounded in convex AI scaling laws and a labor-substitution model. Answers the prior question 'should this be automated, and at what intensity?' Codifies Li, Aboutorabi, Lyu, Qian, Fleming, Goehring, Thompson (arXiv:2603.29121, 2026)."
     }
   ]
 }

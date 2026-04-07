@@ -34,6 +34,23 @@ Claude acts as **Chair**, classifies the session (strong consensus / live disagr
 
 ---
 
+### Production Readiness for Agent Workflows (April 2026)
+
+Four skills codifying recent peer-reviewed and arXiv work into actionable Claude Code patterns. Each is grounded in a specific paper, designed to compose with the others, and built around the principle that **the dangerous edges of an agent workflow should be governed by deterministic code, not LLM judgment.**
+
+| Skill | What it does | Primary source |
+|---|---|---|
+| **[`automation-intensity-decision`](skills/automation-intensity-decision/)** | Decide whether to automate a task fully, partially, or not at all — using a cost-minimization framework grounded in convex AI scaling laws and a labor-substitution model. Answers the prior question the other three skip: *should* this be automated, and at what intensity? | Li, Aboutorabi, Lyu, Qian, Fleming, Goehring, Thompson — *Economics of Human and AI Collaboration: When is Partial Automation More Attractive than Full Automation?* ([arXiv:2603.29121](https://arxiv.org/abs/2603.29121)) |
+| **[`hierarchical-skill-extraction`](skills/hierarchical-skill-extraction/)** | Turn raw agent trajectories into a reusable, three-tier skill library (planning → functional → atomic) so agents get progressively more capable across runs without retraining. | Li et al. — *SkillX: Automatically Constructing Skill Knowledge Bases for Agents* ([arXiv:2604.04804](https://arxiv.org/abs/2604.04804)) |
+| **[`human-delegation-provenance`](skills/human-delegation-provenance/)** | Design Ed25519 + RFC 8785 cryptographic provenance chains that prove every irreversible agent action was authorized by a specific human through a verifiable, offline-checkable chain of delegations. | Dalugoda — *HDP: A Lightweight Cryptographic Protocol for Human Delegation Provenance in Agentic AI Systems* ([arXiv:2604.04522](https://arxiv.org/abs/2604.04522)) |
+| **[`audited-agent-handoff`](skills/audited-agent-handoff/)** | Design multi-agent workflows with deterministic validators and fail-stop audited handoffs at every irreversible frontier edge, so bad LLM outputs cannot reach production without an independent gate catching them. | Guan, Liu, Wu, Bahreini — *Exploring Robust Multi-Agent Workflows for Environmental Data Management* ([arXiv:2604.01647](https://arxiv.org/abs/2604.01647), PEARC 2026) |
+
+**How they compose.** The four answer four questions in order: *should we?* (automation-intensity-decision) → *how capable?* (hierarchical-skill-extraction) → *who authorized?* (human-delegation-provenance) → *is the output safe?* (audited-agent-handoff). Use them together when the stakes warrant it; ignore them when they don't.
+
+Each skill includes a `SKILL.md` (the progressive-disclosure entry point) and a `references/` directory with schemas, algorithms, and worked examples that the skill body loads on demand. These patterns underpin how I think about agent workflows at [Everform](https://everform.ai) — production readiness for agent workflows.
+
+---
+
 ## Installation
 
 ### Via Plugin Marketplace (recommended)
@@ -41,6 +58,10 @@ Claude acts as **Chair**, classifies the session (strong consensus / live disagr
 ```
 /plugin marketplace add deashidle-stack/claude-skills
 /plugin install council@deveras-skills
+/plugin install automation-intensity-decision@deveras-skills
+/plugin install hierarchical-skill-extraction@deveras-skills
+/plugin install human-delegation-provenance@deveras-skills
+/plugin install audited-agent-handoff@deveras-skills
 ```
 
 ### Manual
